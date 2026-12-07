@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/banner.png" alt="Uziner Profile Banner" width="100%" />
+  <img src="./banner.png" alt="Uziner Profile Banner" width="100%" />
 
   <br /><br />
 
@@ -64,9 +64,9 @@ Saya menjalankan konfigurasi **Dual-Boot Windows 10 & Kali Linux** untuk memisah
 
 ---
 
-### 📚 Sisi Non-IT: Sastra, Riset, & Hobi
+### 📚 Sisi Non-IT: Sastra, Riset, Desain & Hobi
 
-Ketika tidak sedang berhadapan dengan baris kode dan terminal, keseharian saya diisi oleh kajian kebahasaan, desain visual, hingga urusan mekanikal di jalan raya.
+Ketika tidak sedang berhadapan dengan baris kode dan terminal, keseharian saya diisi oleh kajian kebahasaan, desain visual, hingga aktivitas eksplorasi di luar layar.
 
 * **📖 Bahasa, Sastra & Riset Akademik**
   * Mahasiswa Tadris Bahasa Indonesia yang mendalami kajian morfologi (reduplikasi), sosiologi sastra (strukturalisme genetik Lucien Goldmann), hingga semiotika puisi (Michael Riffaterre).
