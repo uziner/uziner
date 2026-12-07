@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="Uziner Profile Banner" width="100%" />
+  <img src="/banner.png" alt="Uziner Profile Banner" width="100%" />
 
   <br /><br />
 
